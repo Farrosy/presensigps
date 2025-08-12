@@ -15,27 +15,11 @@
 !storage/app/public/uploads/
 !storage/app/public/uploads/**
 
-# Ignore storage symlink
+# Fix: Jangan abaikan public/storage agar pengecualian berfungsi
+# (hapus atau ubah baris ini)
 /public/storage
+
+# Jangan abaikan uploads di dalam public/storage
+!public/storage/
 !public/storage/uploads/
 !public/storage/uploads/**
-
-# Environment and config
-.env
-.env.backup
-.env.production
-.auth.json
-
-# IDE / Editor / Tool specific
-/.idea
-/.vscode
-/.fleet
-/.zed
-/.nova
-Homestead.yaml
-Homestead.json
-.phpactor.json
-
-# Log files
-npm-debug.log
-yarn-error.log
